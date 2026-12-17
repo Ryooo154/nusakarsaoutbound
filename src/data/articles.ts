@@ -333,115 +333,37 @@ export const ARTICLES: Article[] = [
         ],
       },
       {
-        heading: '3. Ide Permainan Dalam Ruangan Pengganti Saat Hujan Turun',
+        heading: '3. Perlengkapan Darurat Panitia Menghadapi Musim Hujan',
         paragraphs: [
-          'Perpindahan ke dalam aula tidak mengurangi keseruan acara. Fasilitator cukup mengganti permainan berbasis lari dengan tebak kata keluarga, kuis ringan, lomba menyusun menara gelas, atau sesi bernyanyi bersama. Kegiatan lapangan baru boleh dilanjutkan kembali setelah hujan benar-benar reda dan tidak ada guruh selama minimal 30 menit.',
-        ],
-      },
-    ],
-  },
-  {
-    slug: 'perlengkapan-darurat-panitia-outbound-musim-hujan',
-    title: 'Daftar Perlengkapan Darurat Panitia Outbound untuk Menghadapi Musim Hujan',
-    category: 'Keselamatan',
-    publishedAt: '17 Desember 2026',
-    readTime: '6 Menit Baca',
-    author: 'Tim Editorial Wisata dan Outbound',
-    authorRole: 'Praktisi Fasilitasi Kegiatan Luar Ruang',
-    image: '/images/pkg-corporate.jpg',
-    excerpt:
-      'Daftar perlengkapan darurat panitia outbound musim hujan mencakup jas hujan ringan, payung besar, kotak kedap air, penutup kabel listrik, handuk kering, serta minuman hangat.',
-    callout:
-      'Sekitar 45 persen kerusakan properti teknis acara outdoor terjadi akibat minimnya penutup tahan air untuk perangkat suara dan kabel listrik.',
-    sections: [
-      {
-        heading: '1. Perlengkapan Pelindung Peserta yang Wajib Disediakan Panitia',
-        paragraphs: [
-          'Meskipun setiap peserta umumnya diminta membawa perlengkapan pribadi, panitia tetap perlu menyediakan stok cadangan minimal 20 hingga 30 persen dari total rombongan untuk mengantisipasi peserta yang lupa membawa pelindung hujan.',
+          'Meskipun setiap peserta umumnya diminta membawa perlengkapan pribadi, panitia tetap perlu menyediakan stok cadangan minimal 20 hingga 30 persen dari total rombongan untuk mengantisipasi peserta yang lupa membawa pelindung hujan, serta mengamankan perangkat teknis acara.',
         ],
         bullets: [
           'Payung besar berkerangka kuat (minimal 5–10 buah) untuk kru penjemput mendampingi lansia dan ibu membawa bayi.',
-          'Jas hujan ponco sekali pakai di meja registrasi agar mudah dibagikan dalam hitungan detik saat gerimis turun.',
-          'Handuk kecil kering dan selimut darurat tipis di pos kesehatan untuk mencegah penurunan suhu tubuh.',
-          'Kantong plastik serbaguna berukuran besar untuk membungkus sepatu atau pakaian basah peserta.',
+          'Jas hujan ponco sekali pakai di meja registrasi, handuk kecil kering, serta kantong plastik besar untuk pakaian basah.',
+          'Kotak penyimpanan kedap air untuk dokumen dan kartu game, serta terpal tebal dan posisi colokan listrik di atas meja agar tidak menyentuh rumput basah.',
+          'Minuman hangat seperti teh manis, jahe hangat, atau kopi seduh yang disiapkan lebih awal saat langit mendung.',
         ],
       },
       {
-        heading: '2. Melindungi Peralatan Teknis dan Dokumen Acara dari Hujan',
+        heading: '4. Ide Permainan Indoor Pengganti Saat Hujan Turun',
         paragraphs: [
-          'Simpan semua colokan listrik dan kabel ekstensi di atas meja atau kotak plastik berlubang kecil agar tidak bersentuhan langsung dengan rumput basah. Siapkan terpal plastik tebal di dekat meja operator audio untuk menutup speaker dan mixer seketika, serta masukkan daftar hadir dan kartu permainan ke dalam kotak kontainer kedap air.',
-        ],
-      },
-      {
-        heading: '3. Imbauan Perlengkapan Pribadi & Minuman Hangat',
-        paragraphs: [
-          'Kirimkan pengingat melalui grup koordinasi minimal H-2 keberangkatan agar peserta membawa pakaian ganti dalam plastik terpisah, jaket tahan angin, sandal anti selip, dan obat pribadi. Sediakan pula teh manis, jahe hangat, atau kopi seduh lebih awal saat langit mendung.',
-        ],
-      },
-    ],
-  },
-  {
-    slug: 'ide-permainan-indoor-pengganti-outbound-hujan',
-    title: 'Ide Permainan Indoor Pengganti saat Acara Outbound Terkendala Hujan',
-    category: 'Tips Outbound',
-    publishedAt: '17 Desember 2026',
-    readTime: '6 Menit Baca',
-    author: 'Tim Editorial Wisata dan Outbound',
-    authorRole: 'Praktisi Fasilitasi Kegiatan Luar Ruang',
-    image: '/images/pkg-fun-gathering.jpg',
-    excerpt:
-      'Temukan beragam ide permainan indoor pengganti saat acara outbound terkendala hujan agar kebersamaan tim tetap seru, kompak, dan meriah di dalam aula.',
-    callout:
-      'Lebih dari 64 persen aktivitas pemecahan masalah dan komunikasi tim terbukti sama efektifnya saat dilakukan di dalam ruangan dengan panduan fasilitator yang tepat.',
-    sections: [
-      {
-        heading: '1. Permainan Indoor Team Building yang Mudah Diterapkan',
-        paragraphs: [
-          'Perubahan lokasi dari lapangan ke dalam aula tidak mengurangi nilai kerja sama tim apabila permainan pengganti disiapkan dengan energi yang sama. Berikut empat ide permainan berdurasi 15–20 menit yang aman dimainkan di ruang terbatas:',
+          'Perpindahan ke dalam aula tidak mengurangi nilai kerja sama tim. Geser meja kursi ke sisi dinding, gunakan pengeras suara yang jelas, dan hindari permainan lari cepat di lantai licin. Berikut ide permainan berdurasi 15–20 menit yang mudah diterapkan:',
         ],
         bullets: [
-          'Menara Sedotan & Selotip: Setiap kelompok diberi 30 sedotan dan 1 selotip untuk membangun menara tertinggi yang berdiri sendiri selama 1 menit.',
-          'Pesan Berantai dengan Gaya: Peserta meneruskan satu kata tugas hanya melalui gerakan tubuh tanpa suara untuk melatih kejelasan komunikasi.',
-          'Estafet Bola Pingpong dengan Gelas: Dua tim berlomba memindahkan bola pingpong dari ujung meja ke ujung lain tanpa berlari.',
-          'Tebak Kata & Yel-Yel Kelompok: Setiap tim membuat yel-yel penyemangat 10 menit lalu tampil bersama di depan panggung aula.',
+          'Menara Sedotan & Selotip: membangun menara tertinggi yang berdiri sendiri selama 1 menit.',
+          'Pesan Berantai dengan Gaya: meneruskan kata tugas lewat gerakan tubuh tanpa suara.',
+          'Estafet Bola Pingpong dengan Gelas: memindahkan bola antar-ujung meja tanpa berlari.',
+          'Tebak Kata & Yel-Yel Kelompok: membuat yel-yel 10 menit dan menampilkannya bersama di aula.',
         ],
       },
       {
-        heading: '2. Menata Ruang Aula & Menghindari Kesalahan Umum',
+        heading: '5. Prosedur Keselamatan Petir & Evakuasi (Aturan 30-30)',
         paragraphs: [
-          'Geser meja kursi ke sisi dinding, gunakan mikrofon dan pengeras suara yang jelas karena suara hujan di atap cukup bising, serta hindari permainan berlari cepat di lantai aula yang licin akibat sol sepatu basah. Mulailah pemanasan ringan dalam lima menit pertama agar peserta tidak sibuk bermain ponsel.',
-        ],
-      },
-    ],
-  },
-  {
-    slug: 'prosedur-keselamatan-petir-evakuasi-outbound',
-    title: 'Prosedur Keselamatan Petir dan Evakuasi saat Kegiatan Outbound di Alam',
-    category: 'Keselamatan',
-    publishedAt: '17 Desember 2026',
-    readTime: '6 Menit Baca',
-    author: 'Tim Editorial Wisata dan Outbound',
-    authorRole: 'Praktisi Fasilitasi Kegiatan Luar Ruang',
-    image: '/images/pkg-adventure.jpg',
-    excerpt:
-      'Pahami prosedur keselamatan petir dengan aturan 30-30 dan langkah evakuasi menuju bangunan permanen tertutup saat cuaca ekstrem melanda area outbound.',
-    callout:
-      'Aturan 30-30: wajib evakuasi bila jeda kilat dan guruh kurang dari 30 detik, serta tunggu minimal 30 menit setelah guruh terakhir sebelum kembali ke lapangan.',
-    sections: [
-      {
-        heading: '1. Memahami Aturan 30-30 dalam Keselamatan Petir',
-        paragraphs: [
-          'Ketika melihat kilatan cahaya petir, hitung detik hingga suara guruh terdengar. Jeda kurang dari 30 detik menandakan badai petir berada dalam radius dekat yang mampu menyambar area kegiatan. Koordinator lapangan wajib membunyikan peluit tanda berhenti dan mengarahkan evakuasi segera.',
-        ],
-      },
-      {
-        heading: '2. Urutan Prosedur Evakuasi Menuju Tempat Aman',
-        paragraphs: [
-          'Keselamatan jiwa peserta berada di atas jadwal acara. Lakukan langkah evakuasi berikut secara tertib:',
+          'Keselamatan jiwa peserta berada di atas jadwal acara. Terapkan aturan 30-30: apabila jeda antara kilatan petir dan suara guruh kurang dari 30 detik, hentikan seluruh permainan lapangan segera dan tunggu minimal 30 menit setelah guruh terakhir sebelum kembali ke area terbuka.',
         ],
         bullets: [
-          'Hentikan seluruh permainan, matikan sumber listrik luar ruang, dan kosongkan wahana tali baja atau tiang tinggi.',
-          'Arahkan rombongan masuk ke bangunan beton permanen tertutup (gedung pertemuan/lobby resort) atau mobil beratap logam tertutup.',
+          'Matikan sumber listrik luar ruang dan kosongkan wahana tali baja atau tiang tinggi secepat mungkin.',
+          'Arahkan rombongan masuk ke bangunan beton permanen tertutup atau mobil beratap logam tertutup rapat.',
           'Jauhi pohon tinggi yang berdiri sendiri, gazebo kayu terbuka tanpa dinding, tenda terpal tipis, aliran sungai, dan pagar kawat.',
           'Hitung ulang jumlah peserta berdasarkan daftar hadir di titik perlindungan untuk memastikan tidak ada yang tertinggal.',
         ],
