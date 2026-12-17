@@ -177,4 +177,275 @@ export const ARTICLES: Article[] = [
       },
     ],
   },
+  {
+    slug: 'kriteria-memilih-tempat-outbound-keluarga',
+    title: 'Kriteria Memilih Tempat Outbound yang Aman dan Nyaman bagi Peserta Keluarga',
+    category: 'Rekomendasi Lokasi',
+    publishedAt: '17 Desember 2026',
+    readTime: '7 Menit Baca',
+    author: 'Tim Editorial Wisata dan Outbound',
+    authorRole: 'Praktisi Fasilitasi Kegiatan Luar Ruang',
+    image: '/images/pkg-fun-gathering.jpg',
+    excerpt:
+      'Kriteria memilih tempat outbound ramah keluarga mencakup kontur lahan datar, akses kendaraan mudah, sanitasi bersih, ruang berteduh luas, serta fasilitas medis memadai.',
+    callout:
+      'Lebih dari 68 persen wisatawan keluarga memprioritaskan kebersihan sanitasi dan kesiapan fasilitas kesehatan saat memilih lokasi acara luar ruang.',
+    sections: [
+      {
+        heading: '1. Kriteria Utama Tempat Outbound Ramah Keluarga',
+        paragraphs: [
+          'Peserta keluarga terdiri dari rentang usia beragam mulai dari balita, remaja, orang dewasa, hingga lanjut usia sehingga standar keselamatan lokasi wajib menjadi prioritas utama. Anak-anak cenderung aktif berlari tanpa memperhatikan kondisi permukaan tanah, sementara peserta lanjut usia membutuhkan jalur pejalan kaki yang stabil dan tidak menanjak tajam.',
+          'Selain aspek fisik bangunan, faktor lingkungan mikro seperti suhu udara dan kecepatan angin juga perlu diperhatikan. Lokasi outbound yang terlalu panas tanpa pepohonan rindang berisiko memicu kelelahan pada anak-anak, sedangkan kawasan dataran tinggi yang dingin membutuhkan ruang tertutup agar peserta tetap nyaman.',
+        ],
+        bullets: [
+          'Kontur permukaan tanah rata, bebas jurang curam tanpa pagar, serta bebas batu tajam atau akar pohon mencuat.',
+          'Akses jalan aspal mulus untuk kendaraan pribadi, kereta dorong bayi, kursi roda, serta akses cepat ambulans darurat.',
+          'Toilet bersih dalam jumlah memadai, tempat cuci tangan, ruang menyusui, mushola nyaman, dan ruang makan teduh.',
+          'Pos kesehatan darurat dengan kotak P3K standar, oksigen portabel, tandu, serta petugas pertolongan pertama.',
+        ],
+      },
+      {
+        heading: '2. Menilai Standar Keamanan Area Permainan & Aksesibilitas',
+        paragraphs: [
+          'Untuk wahana permainan ketinggian seperti jembatan tali atau flying fox, panitia wajib memastikan sabuk pengaman tubuh, helm, dan tali karmantel diperiksa rutin serta memiliki batas usia dan tinggi badan minimum. Pencahayaan lampu taman di area parkir dan jalur menuju ruang makan juga penting jika acara berlangsung hingga sore hari.',
+          'Jarak antara area parkir kendaraan dan lokasi acara utama sebaiknya dapat ditempuh dengan berjalan kaki santai kurang dari lima menit, atau tersedia kendaraan antar-jemput internal yang terawat.',
+        ],
+      },
+      {
+        heading: '3. Kesalahan Umum Saat Memilih Tempat Outbound Keluarga',
+        paragraphs: [
+          'Banyak panitia tergiur potongan harga sewa atau foto estetik di media sosial tanpa survei fisik 4–6 minggu sebelum acara. Akibatnya, saat hari pelaksanaan tiba, tangga menuju ruang makan terlalu curam bagi lansia atau pasokan air bersih kamar mandi terputus. Selalu tanyakan juga kebijakan privasi area agar lokasi tidak terlalu padat oleh rombongan lain pada tanggal yang sama.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'checklist-keamanan-lokasi-outbound-keluarga',
+    title: 'Cara Menyusun Checklist Keamanan Lokasi Outbound Keluarga Sebelum Acara',
+    category: 'Keselamatan',
+    publishedAt: '17 Desember 2026',
+    readTime: '6 Menit Baca',
+    author: 'Tim Editorial Wisata dan Outbound',
+    authorRole: 'Praktisi Fasilitasi Kegiatan Luar Ruang',
+    image: '/images/pkg-ldks.jpg',
+    excerpt:
+      'Gunakan checklist keamanan lokasi outbound keluarga sebelum acara untuk memastikan jalur aman, sanitasi bersih, peralatan layak, dan kesiapan medis terpenuhi.',
+    callout:
+      'Pengecekan akhir wajib dilakukan ulang satu hingga dua jam sebelum peserta keluarga tiba untuk memastikan area bersih dari genangan air maupun ranting jatuh.',
+    sections: [
+      {
+        heading: '1. Mengapa Checklist Keamanan Tertulis Penting bagi Panitia?',
+        paragraphs: [
+          'Tanpa daftar periksa tertulis, keputusan memilih tempat acara sering didominasi kesan sesaat seperti udara sejuk atau harga sewa murah. Dengan lembar checklist keamanan, panitia memiliki acuan standar yang objektif saat menanyakan prosedur darurat kepada pengelola lokasi maupun vendor permainan.',
+        ],
+      },
+      {
+        heading: '2. Poin Pemeriksaan Fisik Area dan Fasilitas Umum',
+        paragraphs: [
+          'Berikut urutan pemeriksaan yang dapat dijalankan panitia secara sistematis saat berjalan mengelilingi area outbound keluarga:',
+        ],
+        bullets: [
+          'Kondisi permukaan lapangan: rumput rata, tidak tergenang air, bebas pecahan kaca, dan jauh dari sarang serangga.',
+          'Keamanan batas lahan & sumber air: pagar pengaman kuat di dekat kolam, aliran sungai, atau tepi jurang.',
+          'Kelayakan sanitasi & air bersih: kran lancar, kunci pintu toilet berfungsi, keset anti selip, dan jarak toilet dekat.',
+          'Kekuatan jaringan komunikasi seluler: sinyal telepon dan internet tersedia di titik kumpul utama untuk panggilan darurat.',
+        ],
+      },
+      {
+        heading: '3. Memverifikasi Kesiapan Medis dan Peralatan Permainan',
+        paragraphs: [
+          'Periksa kelengkapan kotak P3K, catat nama serta jarak rumah sakit atau puskesmas dengan layanan gawat darurat 24 jam (idealnya maksimal 15–20 menit perjalanan). Untuk permainan yang melibatkan tali, helm, atau pelampung, lakukan pengamatan visual terhadap jahitan sabuk pengaman, pengait besi bebas karat, dan helm bebas retakan.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'perbedaan-tempat-outbound-perusahaan-dan-keluarga',
+    title: 'Perbedaan Kebutuhan Tempat Outbound Perusahaan dan Gathering Keluarga',
+    category: 'Tips Outbound',
+    publishedAt: '17 Desember 2026',
+    readTime: '6 Menit Baca',
+    author: 'Tim Editorial Wisata dan Outbound',
+    authorRole: 'Praktisi Fasilitasi Kegiatan Luar Ruang',
+    image: '/images/hero-outbound.jpg',
+    excerpt:
+      'Pahami perbedaan kebutuhan tempat outbound perusahaan dan gathering keluarga dari sisi kontur lahan, fasilitas, serta ritme acara agar pilihan lokasi tepat sasaran.',
+    callout:
+      'Lebih dari 60 persen panitia family day perusahaan menyesuaikan ulang konsep lokasi agar peserta pasangan dan anak-anak dapat berinteraksi dengan nyaman.',
+    sections: [
+      {
+        heading: '1. Mengapa Lokasi Outbound Perusahaan Belum Tentu Cocok untuk Keluarga?',
+        paragraphs: [
+          'Kegiatan team building korporat biasanya dirancang untuk melatih ketangkasan, kepemimpinan, dan pemecahan masalah di bawah tekanan waktu, sehingga lokasi yang dipilih terkadang berupa kawasan hutan alami atau bantaran sungai berbatu. Bagi peserta dewasa yang sehat, kondisi ini menambah keseruan.',
+          'Sebaliknya, ketika peserta membawa pasangan, anak di bawah sepuluh tahun, dan orang tua lanjut usia, jalur licin serta ketiadaan tempat duduk permanen langsung menghambat kenyamanan kebersamaan keluarga.',
+        ],
+      },
+      {
+        heading: '2. Perbandingan Aspek Utama Kedua Jenis Lokasi',
+        paragraphs: [
+          'Panitia perlu membedakan empat aspek utama sebelum memesan tempat:',
+        ],
+        bullets: [
+          'Kontur Lahan: Perusahaan boleh menantang/berbukit; keluarga wajib datar, aman dari jurang, dan ramah kursi roda.',
+          'Fokus Fasilitas: Perusahaan butuh lapangan luas & sound system bertenaga; keluarga butuh toilet bersih dekat arena, ruang menyusui, dan area bermain anak.',
+          'Tempo Aktivitas: Perusahaan padat dan terstruktur; keluarga santai (40% kegiatan terpandu, 60% waktu bebas).',
+          'Menu Konsumsi: Perusahaan standar porsi dewasa; keluarga wajib menyediakan opsi menu tidak pedas dan ramah anak.',
+        ],
+      },
+      {
+        heading: '3. Merancang Area untuk Acara Gabungan Karyawan dan Keluarga',
+        paragraphs: [
+          'Gunakan pola tata letak terpusat dengan membagi lapangan menjadi zona permainan aktif dewasa di tengah dan zona kreativitas anak di pendopo samping yang terlindung dari panas matahari, sehingga orang tua tetap dapat memantau buah hati dari kejauhan.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'antisipasi-cuaca-hujan-outbound-alam-terbuka',
+    title: 'Antisipasi Cuaca Hujan saat Kegiatan Outbound di Alam Terbuka',
+    category: 'Keselamatan',
+    publishedAt: '17 Desember 2026',
+    readTime: '6 Menit Baca',
+    author: 'Tim Editorial Wisata dan Outbound',
+    authorRole: 'Praktisi Fasilitasi Kegiatan Luar Ruang',
+    image: '/images/pkg-camping.jpg',
+    excerpt:
+      'Strategi antisipasi cuaca hujan saat kegiatan outbound di alam terbuka melalui aula cadangan tertutup, jadwal pagi, serta ide permainan indoor alternatif.',
+    callout:
+      'Kegiatan lapangan terbuka wajib langsung dihentikan apabila hujan disertai kilat, petir, atau angin kencang demi keselamatan jiwa seluruh peserta.',
+    sections: [
+      {
+        heading: '1. Mengapa Rencana Cadangan Cuaca Wajib Dimiliki Panitia?',
+        paragraphs: [
+          'Perubahan cuaca di kawasan pegunungan dan dataran tinggi Indonesia terjadi sangat cepat, dengan potensi hujan lokal pada siang menuju sore hari. Banyak kegiatan gagal bukan karena hujan itu sendiri, melainkan karena ketidaksiapan panitia mengatur perpindahan peserta menuju ruang berteduh yang memadai.',
+        ],
+      },
+      {
+        heading: '2. Strategi Mengatur Jadwal dan Lokasi Saat Potensi Hujan Tinggi',
+        paragraphs: [
+          'Penyesuaian jadwal dan fasilitas sejak tahap pemesanan tempat membuat acara tetap berjalan hangat tanpa rasa panik:',
+        ],
+        bullets: [
+          'Pindahkan sesi permainan fisik luar ruang ke jam pagi antara pukul 08.00 hingga 11.30 WIB saat cuaca cenderung lebih cerah.',
+          'Pastikan lokasi memiliki aula tertutup atau pendopo besar berkapasitas setara seluruh peserta dengan lantai tidak licin.',
+          'Siapkan cadangan payung besar dan jas hujan ringan di meja panitia untuk membantu lansia dan ibu dengan balita.',
+          'Pantau prakiraan cuaca BMKG mulai H-3 keberangkatan agar peserta dapat membawa jaket hangat dan pakaian ganti.',
+        ],
+      },
+      {
+        heading: '3. Ide Permainan Dalam Ruangan Pengganti Saat Hujan Turun',
+        paragraphs: [
+          'Perpindahan ke dalam aula tidak mengurangi keseruan acara. Fasilitator cukup mengganti permainan berbasis lari dengan tebak kata keluarga, kuis ringan, lomba menyusun menara gelas, atau sesi bernyanyi bersama. Kegiatan lapangan baru boleh dilanjutkan kembali setelah hujan benar-benar reda dan tidak ada guruh selama minimal 30 menit.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'perlengkapan-darurat-panitia-outbound-musim-hujan',
+    title: 'Daftar Perlengkapan Darurat Panitia Outbound untuk Menghadapi Musim Hujan',
+    category: 'Keselamatan',
+    publishedAt: '17 Desember 2026',
+    readTime: '6 Menit Baca',
+    author: 'Tim Editorial Wisata dan Outbound',
+    authorRole: 'Praktisi Fasilitasi Kegiatan Luar Ruang',
+    image: '/images/pkg-corporate.jpg',
+    excerpt:
+      'Daftar perlengkapan darurat panitia outbound musim hujan mencakup jas hujan ringan, payung besar, kotak kedap air, penutup kabel listrik, handuk kering, serta minuman hangat.',
+    callout:
+      'Sekitar 45 persen kerusakan properti teknis acara outdoor terjadi akibat minimnya penutup tahan air untuk perangkat suara dan kabel listrik.',
+    sections: [
+      {
+        heading: '1. Perlengkapan Pelindung Peserta yang Wajib Disediakan Panitia',
+        paragraphs: [
+          'Meskipun setiap peserta umumnya diminta membawa perlengkapan pribadi, panitia tetap perlu menyediakan stok cadangan minimal 20 hingga 30 persen dari total rombongan untuk mengantisipasi peserta yang lupa membawa pelindung hujan.',
+        ],
+        bullets: [
+          'Payung besar berkerangka kuat (minimal 5–10 buah) untuk kru penjemput mendampingi lansia dan ibu membawa bayi.',
+          'Jas hujan ponco sekali pakai di meja registrasi agar mudah dibagikan dalam hitungan detik saat gerimis turun.',
+          'Handuk kecil kering dan selimut darurat tipis di pos kesehatan untuk mencegah penurunan suhu tubuh.',
+          'Kantong plastik serbaguna berukuran besar untuk membungkus sepatu atau pakaian basah peserta.',
+        ],
+      },
+      {
+        heading: '2. Melindungi Peralatan Teknis dan Dokumen Acara dari Hujan',
+        paragraphs: [
+          'Simpan semua colokan listrik dan kabel ekstensi di atas meja atau kotak plastik berlubang kecil agar tidak bersentuhan langsung dengan rumput basah. Siapkan terpal plastik tebal di dekat meja operator audio untuk menutup speaker dan mixer seketika, serta masukkan daftar hadir dan kartu permainan ke dalam kotak kontainer kedap air.',
+        ],
+      },
+      {
+        heading: '3. Imbauan Perlengkapan Pribadi & Minuman Hangat',
+        paragraphs: [
+          'Kirimkan pengingat melalui grup koordinasi minimal H-2 keberangkatan agar peserta membawa pakaian ganti dalam plastik terpisah, jaket tahan angin, sandal anti selip, dan obat pribadi. Sediakan pula teh manis, jahe hangat, atau kopi seduh lebih awal saat langit mendung.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'ide-permainan-indoor-pengganti-outbound-hujan',
+    title: 'Ide Permainan Indoor Pengganti saat Acara Outbound Terkendala Hujan',
+    category: 'Tips Outbound',
+    publishedAt: '17 Desember 2026',
+    readTime: '6 Menit Baca',
+    author: 'Tim Editorial Wisata dan Outbound',
+    authorRole: 'Praktisi Fasilitasi Kegiatan Luar Ruang',
+    image: '/images/pkg-fun-gathering.jpg',
+    excerpt:
+      'Temukan beragam ide permainan indoor pengganti saat acara outbound terkendala hujan agar kebersamaan tim tetap seru, kompak, dan meriah di dalam aula.',
+    callout:
+      'Lebih dari 64 persen aktivitas pemecahan masalah dan komunikasi tim terbukti sama efektifnya saat dilakukan di dalam ruangan dengan panduan fasilitator yang tepat.',
+    sections: [
+      {
+        heading: '1. Permainan Indoor Team Building yang Mudah Diterapkan',
+        paragraphs: [
+          'Perubahan lokasi dari lapangan ke dalam aula tidak mengurangi nilai kerja sama tim apabila permainan pengganti disiapkan dengan energi yang sama. Berikut empat ide permainan berdurasi 15–20 menit yang aman dimainkan di ruang terbatas:',
+        ],
+        bullets: [
+          'Menara Sedotan & Selotip: Setiap kelompok diberi 30 sedotan dan 1 selotip untuk membangun menara tertinggi yang berdiri sendiri selama 1 menit.',
+          'Pesan Berantai dengan Gaya: Peserta meneruskan satu kata tugas hanya melalui gerakan tubuh tanpa suara untuk melatih kejelasan komunikasi.',
+          'Estafet Bola Pingpong dengan Gelas: Dua tim berlomba memindahkan bola pingpong dari ujung meja ke ujung lain tanpa berlari.',
+          'Tebak Kata & Yel-Yel Kelompok: Setiap tim membuat yel-yel penyemangat 10 menit lalu tampil bersama di depan panggung aula.',
+        ],
+      },
+      {
+        heading: '2. Menata Ruang Aula & Menghindari Kesalahan Umum',
+        paragraphs: [
+          'Geser meja kursi ke sisi dinding, gunakan mikrofon dan pengeras suara yang jelas karena suara hujan di atap cukup bising, serta hindari permainan berlari cepat di lantai aula yang licin akibat sol sepatu basah. Mulailah pemanasan ringan dalam lima menit pertama agar peserta tidak sibuk bermain ponsel.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'prosedur-keselamatan-petir-evakuasi-outbound',
+    title: 'Prosedur Keselamatan Petir dan Evakuasi saat Kegiatan Outbound di Alam',
+    category: 'Keselamatan',
+    publishedAt: '17 Desember 2026',
+    readTime: '6 Menit Baca',
+    author: 'Tim Editorial Wisata dan Outbound',
+    authorRole: 'Praktisi Fasilitasi Kegiatan Luar Ruang',
+    image: '/images/pkg-adventure.jpg',
+    excerpt:
+      'Pahami prosedur keselamatan petir dengan aturan 30-30 dan langkah evakuasi menuju bangunan permanen tertutup saat cuaca ekstrem melanda area outbound.',
+    callout:
+      'Aturan 30-30: wajib evakuasi bila jeda kilat dan guruh kurang dari 30 detik, serta tunggu minimal 30 menit setelah guruh terakhir sebelum kembali ke lapangan.',
+    sections: [
+      {
+        heading: '1. Memahami Aturan 30-30 dalam Keselamatan Petir',
+        paragraphs: [
+          'Ketika melihat kilatan cahaya petir, hitung detik hingga suara guruh terdengar. Jeda kurang dari 30 detik menandakan badai petir berada dalam radius dekat yang mampu menyambar area kegiatan. Koordinator lapangan wajib membunyikan peluit tanda berhenti dan mengarahkan evakuasi segera.',
+        ],
+      },
+      {
+        heading: '2. Urutan Prosedur Evakuasi Menuju Tempat Aman',
+        paragraphs: [
+          'Keselamatan jiwa peserta berada di atas jadwal acara. Lakukan langkah evakuasi berikut secara tertib:',
+        ],
+        bullets: [
+          'Hentikan seluruh permainan, matikan sumber listrik luar ruang, dan kosongkan wahana tali baja atau tiang tinggi.',
+          'Arahkan rombongan masuk ke bangunan beton permanen tertutup (gedung pertemuan/lobby resort) atau mobil beratap logam tertutup.',
+          'Jauhi pohon tinggi yang berdiri sendiri, gazebo kayu terbuka tanpa dinding, tenda terpal tipis, aliran sungai, dan pagar kawat.',
+          'Hitung ulang jumlah peserta berdasarkan daftar hadir di titik perlindungan untuk memastikan tidak ada yang tertinggal.',
+        ],
+      },
+    ],
+  },
 ];
